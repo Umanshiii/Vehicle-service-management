@@ -4,7 +4,7 @@ An end-to-end Pega Infinity case management application designed to automate and
 
 ---
 
-## 🚀 Application Overview
+## Application Overview
 
 * **Application Name:** `NIP-VehicleService-UmanshiGupta`
 * **Case Type Name:** `Vehicle Service Request`
